@@ -1,0 +1,6 @@
+[
+    {"nombrefondo":"Test05", "tipomoneda":"PEN","tipodevariabilidad":"fixed","inversionminima":"12 meses", "tiempo":"12 meses"},
+    {"nombrefondo":"Test06", "tipomoneda":"USD","tipodevariabilidad":"variable","inversionminima":"12 meses", "tiempo":"12 meses"},
+    {"nombrefondo":"Test07", "tipomoneda":"USD","tipodevariabilidad":"fixed","inversionminima":"12", "tiempo":"12 meses"}
+
+]

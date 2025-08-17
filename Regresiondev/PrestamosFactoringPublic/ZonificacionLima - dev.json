@@ -1,0 +1,265 @@
+[{
+   
+    "code_district": "1281",
+    "tipoinmueble":"1"
+   
+   
+},
+{
+   
+    "code_district": "1282",
+     "tipoinmueble":"2"
+ 
+},
+{
+  
+    "code_district": "1283",
+     "tipoinmueble":"3"
+  
+  
+
+
+},
+{
+   
+    "code_district": "1284",
+     "tipoinmueble":"4"
+ 
+},
+{
+  
+    "code_district": "1285",
+     "tipoinmueble":"5"
+
+},
+{
+  
+    "code_district": "1286",
+     "tipoinmueble":"1"
+
+},
+{
+
+    "code_district": "1287",
+     "tipoinmueble":"2"
+
+},
+{
+   
+    "code_district": "1288",
+     "tipoinmueble":"3"
+  
+},
+{
+  
+    "code_district": "1289",
+     "tipoinmueble":"4"
+},
+{
+
+    "code_district": "1290",
+     "tipoinmueble":"5"
+},
+{
+
+    "code_district": "1291",
+     "tipoinmueble":"1"
+  
+},
+{
+   
+    "code_district": "1292",
+     "tipoinmueble":"1"
+},
+{
+   
+    "code_district": "1293",
+     "tipoinmueble":"2"
+     
+},
+{
+  
+    "code_district": "1294",
+     "tipoinmueble":"3"
+},{
+    
+    "code_district": "1295",
+     "tipoinmueble":"4"
+},{
+   
+    "code_district": "1296",
+     "tipoinmueble":"5"
+},
+{
+   
+    "code_district": "1297",
+     "tipoinmueble":"1"
+},{
+  
+    "code_district": "1298",
+     "tipoinmueble":"2"
+},
+{
+  
+    "code_district": "1299",
+     "tipoinmueble":"3"
+},{
+   
+    "code_district": "1300",
+     "tipoinmueble":"4"
+}
+,{
+   
+    "code_district": "1301",
+     "tipoinmueble":"5"
+},
+{
+  
+    "code_district": "1302",
+     "tipoinmueble":"1"
+},
+{
+   
+    "code_district": "1303",
+     "tipoinmueble":"2"
+},
+{
+   
+    "code_district": "1304",
+     "tipoinmueble":"3"
+},
+{
+   
+    "code_district": "1305",
+     "tipoinmueble":"4"
+},
+{
+ 
+    "code_district": "1306",
+     "tipoinmueble":"5"
+},
+{
+  
+    "code_district": "1307",
+     "tipoinmueble":"1"
+},
+{
+  
+    "code_district": "1308",
+     "tipoinmueble":"2"
+},
+{
+  
+    "code_district": "1309", 
+    "tipoinmueble":"3"
+
+},
+{
+    
+    "code_district": "1310",
+     "tipoinmueble":"4"
+},{
+ 
+    "code_district": "1311",
+     "tipoinmueble":"5"
+},
+{
+   
+    "code_district": "1312",
+     "tipoinmueble":"1"
+},
+{
+ 
+    "code_district": "1313",
+     "tipoinmueble":"2"
+},
+{
+    
+    "code_district": "1314",
+     "tipoinmueble":"3"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1315",
+    "name_district": "SAN MARTIN DE PORRES",
+     "tipoinmueble":"4"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1316",
+    "name_district": "SAN MIGUEL",
+     "tipoinmueble":"5"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1317",
+    "name_district": "SANTA ANITA",
+     "tipoinmueble":"1"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1318",
+    "name_district": "SANTA MARIA DEL MAR",
+     "tipoinmueble":"2"
+   
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1319",
+    "name_district": "SANTA ROSA",
+     "tipoinmueble":"3"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1320",
+    "name_district": "SANTIAGO DE SURCO",
+     "tipoinmueble":"4"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1321",
+    "name_district": "SURQUILLO",
+     "tipoinmueble":"5"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1322",
+    "name_district": "VILLA EL SALVADOR",
+    "tipoinmueble":"1"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1323",
+    "name_district": "VILLA MARIA DEL TRIUNFO",
+     "tipoinmueble":"2"
+    
+}
+
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "monto":"14000",
+        "tipomoneda":"1",
+        "motivodeprestamo": "62aaaf91ee722cfdb48a2aff"
+        
+    },
+    {
+        "monto":"14000",
+        "tipomoneda":"2",
+        "motivodeprestamo": "62aaaf91ee722cfdb48a2b00"
+        
+    },
+    {
+        "monto":"14000",
+        "tipomoneda":"1",
+        "motivodeprestamo": "62aaaf91ee722cfdb48a2b01"
+        
+    },
+    {
+        "monto":"14000",
+        "tipomoneda":"2",
+        "motivodeprestamo": "62aaaf91ee722cfdb48a2b02"
+        
+    },
+    {
+        "monto":"14000",
+        "tipomoneda":"1",
+        "motivodeprestamo": "62aaaf91ee722cfdb48a2b03"
+        
+    }
+]

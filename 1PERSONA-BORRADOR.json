@@ -1,0 +1,80 @@
+[
+    {
+        
+       
+       
+        "riesgo": "615fcffa02cc7e11794771e7",
+        "moneda": "PEN",
+        "esquema":"Cuota flexible"
+      
+    },
+    {
+       
+      
+        "riesgo": "615fcffa02cc7e11794771e8",
+        "moneda": "PEN",
+        "esquema":"Cuota fija"
+       
+    },
+    {
+      
+        "riesgo": "615fcffa02cc7e11794771e9",
+        "moneda": "PEN",
+        "esquema":"Cuota puente"
+     
+    },
+    {
+      
+        "riesgo": "615fcffa02cc7e11794771ea",
+        "moneda": "PEN",
+        "esquema":"Cuota mixta"
+     
+    },
+    {
+       
+        "riesgo": "615fcffa02cc7e11794771eb",
+        "moneda": "PEN",
+        "esquema":"Cuota fija"
+      
+    },
+
+    {
+       
+        "riesgo": "615fcffa02cc7e11794771e7",
+        "moneda": "USD",
+        "esquema":"Cuota flexible"
+      
+    },
+    {
+       
+      
+        "riesgo": "615fcffa02cc7e11794771e8",
+        "moneda": "USD",
+        "esquema":"Cuota fija"
+       
+    },
+    {
+      
+      
+        "riesgo": "615fcffa02cc7e11794771e9",
+        "moneda": "USD",
+        "esquema":"Cuota puente"
+     
+    },
+    {
+       
+      
+        "riesgo": "615fcffa02cc7e11794771ea",
+        "moneda": "USD",
+        "esquema":"Cuota mixta"
+     
+    },
+    {
+       
+        "riesgo": "615fcffa02cc7e11794771eb",
+        "moneda": "USD",
+        "esquema":"Cuota fija"
+      
+    }
+    
+]

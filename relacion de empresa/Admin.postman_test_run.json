@@ -1,0 +1,146 @@
+{
+	"id": "21a04709-9b7b-4be2-a704-3bca9fd72e59",
+	"name": "Admin",
+	"timestamp": "2023-10-30T06:34:37.059Z",
+	"collection_id": "20434374-73b41d22-b90e-4739-bdc1-568f6ce8ff70",
+	"folder_id": "20434374-5a9de427-b6a7-43e9-9200-a1dcb073895a",
+	"environment_id": "20434374-aae21784-e178-433a-8474-0adcb391f232",
+	"totalPass": 18,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2023-10-30T06:34:31.798Z",
+	"totalFail": 6,
+	"results": [
+		{
+			"id": "e9d8946b-9496-46ce-b4d0-49b940bc1510",
+			"name": "login",
+			"url": "https://api.dev.prestamype.com/v1/public/auth-employee/login",
+			"time": 93,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response time is less than 200ms": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 6,
+					"fail": 0
+				},
+				"Response time is less than 200ms": {
+					"pass": 6,
+					"fail": 0
+				}
+			},
+			"times": [
+				114,
+				99,
+				90,
+				93,
+				96,
+				93
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": true
+				}
+			]
+		},
+		{
+			"id": "1d3437aa-d2da-498b-a33c-d117a995adcc",
+			"name": "Gestión de quienes hablan de nosotros",
+			"url": "https://api.dev.prestamype.com/v1/admin/who-talks-about-us/",
+			"time": 268,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response time is less than 200ms": false
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 6,
+					"fail": 0
+				},
+				"Response time is less than 200ms": {
+					"pass": 0,
+					"fail": 6
+				}
+			},
+			"times": [
+				1254,
+				273,
+				360,
+				269,
+				359,
+				268
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 200ms": false
+				}
+			]
+		}
+	],
+	"count": 6,
+	"totalTime": 3368,
+	"collection": {
+		"requests": [
+			{
+				"id": "e9d8946b-9496-46ce-b4d0-49b940bc1510",
+				"method": "POST"
+			},
+			{
+				"id": "1d3437aa-d2da-498b-a33c-d117a995adcc",
+				"method": "POST"
+			}
+		]
+	}
+}

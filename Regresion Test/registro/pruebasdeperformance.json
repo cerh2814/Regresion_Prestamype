@@ -1,0 +1,61 @@
+[
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedcc0c0fe95c623272df",
+        "amount": "20.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedcc0c0fe95c623272e2",
+        "amount": "200",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedcc0c0fe95c623272f1",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedcc0c0fe95c623272f4",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd00c0fe95c62327335",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd00c0fe95c62327338",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd00c0fe95c62327341",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd10c0fe95c6232735e",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    }, {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd10c0fe95c62327364",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    },
+    {
+        "fund_id": "669f07fe57a8bf60e20c992c",
+        "investor_id": "669aedd10c0fe95c6232736c",
+        "amount": "200.00",
+        "creation_date": "2024-07-20T05:00:00Z"
+    }
+]

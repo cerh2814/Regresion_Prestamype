@@ -1,0 +1,51 @@
+[{
+    "monto":"14999",
+    "tipodemoneda":"1",
+    "motivo":"6501daa6c33e581d44462b26"
+},
+{
+    "monto":"15000",
+    "tipodemoneda":"1",
+    "motivo":"6501daa6c33e581d44462b27"
+},
+{
+    "monto":"15001",
+    "tipodemoneda":"1",
+    "motivo":"6501daa6c33e581d44462b28"
+},
+{
+    "monto":"25000",
+    "tipodemoneda":"1",
+    "motivo":"6501daa6c33e581d44462b29"
+},
+{
+    "monto":"100000",
+    "tipodemoneda":"1",
+    "motivo":"6501daa6c33e581d44462b2a"
+},
+{
+    "monto":"4999",
+    "tipodemoneda":"2",
+    "motivo":"6501daa6c33e581d44462b26"
+},
+{
+    "monto":"5000",
+   "tipodemoneda":"2",
+    "motivo":"6501daa6c33e581d44462b27"
+},
+{
+    "monto":"5001",
+   "tipodemoneda":"2",
+    "motivo":"6501daa6c33e581d44462b28"
+},
+{
+    "monto":"25000",
+   "tipodemoneda":"2",
+    "motivo":"6501daa6c33e581d44462b29"
+},
+{
+    "monto":"25001",
+   "tipodemoneda":"2",
+    "motivo":"6501daa6c33e581d44462b2a"
+}
+]

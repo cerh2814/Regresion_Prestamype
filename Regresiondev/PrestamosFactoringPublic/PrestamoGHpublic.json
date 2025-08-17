@@ -1,0 +1,38 @@
+[
+    {
+        "risk":"Bajo",
+        "amount":"13999",
+        "esquema":"Cuota fija",
+        "meses":"11"
+    },
+    {
+        "risk":"Moderado",
+        "amount":"14000",
+        "esquema":"Cuota flexible",
+        "meses":"12"
+    },
+    {
+        "risk":"Medio",
+        "amount":"14001",
+        "esquema":"Cuota fija",
+        "meses":"24"
+    },
+    {
+        "risk":"Bajo",
+        "amount":"14002",
+        "esquema":"Cuota flexible",
+        "meses":"36"
+    },
+    {
+        "risk":"Moderado",
+        "amount":"14002",
+        "esquema":"Cuota fija",
+        "meses":"48"
+    },
+    {
+        "risk":"Medio",
+        "amount":"14002",
+        "esquema":"Cuota flexible",
+        "meses":"72"
+    }
+]

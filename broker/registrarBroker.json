@@ -1,0 +1,92 @@
+[
+{
+    "document_type": "ce",
+    "document_number": "0123456789",
+    "phone": "123456789",
+    "email": "cerh2809@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": ""
+},
+{
+    "document_type": "dni",
+    "document_number": "0123456789",
+    "phone": "123456789",
+    "email": "cerh2810@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": ""
+},
+{
+    "document_type": "ce",
+    "document_number": "0123456700",
+    "phone": "123456789",
+    "email": "cerh2809@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": ""
+},
+{
+    "document_type": "dni",
+    "document_number": "4123456789",
+    "phone": "123456789",
+    "email": "cerh2810@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": ""
+},
+{
+    "document_type": "ce",
+    "document_number": "0123456789",
+    "phone": "123456789",
+    "email": "cerh2809@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": ""
+},
+{
+    "document_type": "dni",
+    "document_number": "18064285",
+    "phone": "123456789",
+    "email": "cerh2810@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": "www.youtube.com"
+},
+{
+    "document_type": "ce",
+    "document_number": "003720027",
+    "phone": "123456789",
+    "email": "cerh2809@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": "www.youtube.com"
+},
+{
+    "document_type": "dni",
+    "document_number": "74582222",
+    "phone": "123456789",
+    "email": "cerh2810@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": true,
+    "linkedin_profile": "www.youtube.com"
+},
+{
+    "document_type": "ce",
+    "document_number": "001766062",
+    "phone": "123456789",
+    "email": "cerh2814@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": false,
+    "linkedin_profile": "www.youtube.com"
+},
+{
+    "document_type": "dni",
+    "document_number": "00001222",
+    "phone": "123456789",
+    "email": "cerh2819@yopmail.com",
+    "years_of_experience": "0",
+    "client_portfolio": false,
+    "linkedin_profile": "  "
+}
+]

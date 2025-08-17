@@ -1,0 +1,29 @@
+[
+ {
+    "currency":"USD",
+    "montominimo":"150",
+    "name":"Fondo 01"
+ },
+ {
+    "currency":"USD",
+    "montominimo":"150",
+    "name":"Fondo 02"
+ },
+ {
+    "currency":"USD",
+    "montominimo":"150",
+    "name":"Fondo 03"
+ },
+ {
+    "currency":"USD",
+    "montominimo":"150",
+    "name":"Fondo 04"
+ },
+ {
+    "currency":"USD",
+    "montominimo":"150",
+    "name":"Fondo 05"
+ }
+
+
+]

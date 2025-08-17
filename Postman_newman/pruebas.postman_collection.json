@@ -1,0 +1,145 @@
+{
+	"info": {
+		"_postman_id": "2c1b7569-41cb-48f0-8ade-6f5ff2f2eaf0",
+		"name": "pruebas",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "20434374"
+	},
+	"item": [
+		{
+			"name": "Formulario DNI",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 409 (Conflict)\", function () {\r",
+							"    pm.response.to.have.status(409);\r",
+							"});\r",
+							"pm.test(\"Response time is within acceptable range\", function () {\r",
+							"    pm.expect(pm.response.responseTime).to.be.below(1100);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{local}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "accept-language",
+						"value": "es-ES,es;q=0.9"
+					},
+					{
+						"key": "content-type",
+						"value": "application/json;charset=UTF-8"
+					},
+					{
+						"key": "cookie",
+						"value": "hubspotutk=caf5f2cbd3ce9d605f64ab7f80a58fcf; _gcl_au=1.1.214487379.1718029604; _gid=GA1.2.65650118.1718029604; _ga_ZRFVQD7H1K=GS1.2.1718213229.2.1.1718214257.60.0.0; __hssrc=1; __hstc=31258016.caf5f2cbd3ce9d605f64ab7f80a58fcf.1708975440295.1718374442860.1718376525719.38; _ga=GA1.2.1816147404.1708975434; __hssc=31258016.3.1718376525719; _dc_gtm_UA-89673196-2=1; _ga_VQJR86SKJG=GS1.1.1718374442.48.1.1718378360.40.0.0; _ga_3VSVX7PKDT=GS1.2.1718374442.36.1.1718378360.0.0.0"
+					},
+					{
+						"key": "origin",
+						"value": "https://public.dev.prestamype.com"
+					},
+					{
+						"key": "priority",
+						"value": "u=1, i"
+					},
+					{
+						"key": "referer",
+						"value": "https://public.dev.prestamype.com/"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Google Chrome\";v=\"125\", \"Chromium\";v=\"125\", \"Not.A/Brand\";v=\"24\""
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					},
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "sec-fetch-dest",
+						"value": "empty"
+					},
+					{
+						"key": "sec-fetch-mode",
+						"value": "cors"
+					},
+					{
+						"key": "sec-fetch-site",
+						"value": "same-site"
+					},
+					{
+						"key": "user-agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"prueba205@yopmail.com\",\r\n    \"password\": \"781cerhC\",\r\n    \"document_type\": \"dni\",\r\n    \"document\": \"44658786\",\r\n    \"phone\": \"544444444444\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.dev.prestamype.com/v1/public/identity/account/?captcha_token=03AFcWeA4qQUehVLXqehIz4A9fUb_U2XBskEgzRGUKW1EJNIhIdYb9BrARigedtUR3p0qYWPVl_E0jJALy7On5u5DU99iDMDRAnOHeOrjP-7J0-OtbVtttGAbtK94hgyEHNyJ4n8Ydg6I5-TUK7U9QJHvvl7XTQLVlJWD9NmYKDzvV9w5nvaRCok-R42nuP381XRXwR47Q_K8HdfDTfIqro61EFw9ZjLHTWuDfcF7SQ4g8wlvesBk9JPmV3vSLh1JYQyZ7Kf1b0gveYmZgMo9BO5XoUdMFCQRd6oNtkz31HS5E04_tr-J7DBAz9mL5B4dUgC9IfueYyY1Ig2lcc1UtdaFvQWmn8i0csa3I5dpRoxyoWeFx69CzPeyyiFKZPqNzKAavfHK3ABAq59HHKAqdoApgL7AtVbjIyPOLrJtymYQZjRA9jUko5OZI5lnSrt2HjsFoQ7Gf-uJ8mc0SlpUJVPr5nkUYU6u3QvSoaLDtJgB2qbTa5YyTfR50JcJDjrJt1p6YeKLQSlKRjGyWckZz03f3xPi9AVuk9WMeoH1r6CDp0J0WfarxWkK7u9A0s3DEpq6uSyvaUhBwpIB7IiBtIh-SeK9Wx_aQEt7a1JKgSQykAObCup3z8ZFVs5t_iS9juis-ZBAH0l1PBNHBseihgDE7TjWARwV52yxKcv_sHMRXN2K5McrmIziYZn5fj28oogSttLsY_RA6NgyUs4n_rCNazIIpSH5mAdzx7kCEBxRvWgcAf60h1Pw",
+					"protocol": "https",
+					"host": [
+						"api",
+						"dev",
+						"prestamype",
+						"com"
+					],
+					"path": [
+						"v1",
+						"public",
+						"identity",
+						"account",
+						""
+					],
+					"query": [
+						{
+							"key": "captcha_token",
+							"value": "03AFcWeA4qQUehVLXqehIz4A9fUb_U2XBskEgzRGUKW1EJNIhIdYb9BrARigedtUR3p0qYWPVl_E0jJALy7On5u5DU99iDMDRAnOHeOrjP-7J0-OtbVtttGAbtK94hgyEHNyJ4n8Ydg6I5-TUK7U9QJHvvl7XTQLVlJWD9NmYKDzvV9w5nvaRCok-R42nuP381XRXwR47Q_K8HdfDTfIqro61EFw9ZjLHTWuDfcF7SQ4g8wlvesBk9JPmV3vSLh1JYQyZ7Kf1b0gveYmZgMo9BO5XoUdMFCQRd6oNtkz31HS5E04_tr-J7DBAz9mL5B4dUgC9IfueYyY1Ig2lcc1UtdaFvQWmn8i0csa3I5dpRoxyoWeFx69CzPeyyiFKZPqNzKAavfHK3ABAq59HHKAqdoApgL7AtVbjIyPOLrJtymYQZjRA9jUko5OZI5lnSrt2HjsFoQ7Gf-uJ8mc0SlpUJVPr5nkUYU6u3QvSoaLDtJgB2qbTa5YyTfR50JcJDjrJt1p6YeKLQSlKRjGyWckZz03f3xPi9AVuk9WMeoH1r6CDp0J0WfarxWkK7u9A0s3DEpq6uSyvaUhBwpIB7IiBtIh-SeK9Wx_aQEt7a1JKgSQykAObCup3z8ZFVs5t_iS9juis-ZBAH0l1PBNHBseihgDE7TjWARwV52yxKcv_sHMRXN2K5McrmIziYZn5fj28oogSttLsY_RA6NgyUs4n_rCNazIIpSH5mAdzx7kCEBxRvWgcAf60h1Pw"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

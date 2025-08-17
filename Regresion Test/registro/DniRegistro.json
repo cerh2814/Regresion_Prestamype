@@ -1,0 +1,27 @@
+[
+    {
+        "email":"47452763@yopmail.com",
+        "password": "*9gGcn7103TrmHW0",
+        "document_type": "dni",
+        "document": "47452876"
+        
+    },
+    {
+        "email":"47452764@yopmail.com",
+        "password": "*9gGcn7103TrmHW0",
+         "document_type": "dni",
+        "document": "47452872"
+    },
+    {
+      "email":"47452765@yopmail.com",
+        "password": "*9gGcn7103TrmHW0",
+        "document_type": "dni",
+        "document": "47452878"
+    },
+    {
+        "email":"47452766@yopmail.com",
+        "password": "*9gGcn7103TrmHW0",
+        "document_type": "dni",
+        "document": "47452882"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "name":"Titular gerente"
+    },
+    {
+        "name":"Asistente"
+    },
+    {
+        "name":"Administrador"
+    },
+    {
+        "name":"Representante legal"
+    },
+    {
+        "name":"Gerente de operaciones"
+    },
+    {
+        "name":"Gerente de finanzas"
+    },
+    {
+        "name":"Gerente general"
+    }
+]

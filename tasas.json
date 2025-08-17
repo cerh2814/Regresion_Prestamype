@@ -1,0 +1,16 @@
+[{   "waytopay": "1",
+"risk": "1",
+"rate": "0.58"},
+{   "waytopay": "2",
+"risk": "2",
+"rate": "0.58"},
+{   "waytopay": "3",
+"risk": "3",
+"rate": "0.58"},
+{   "waytopay": "3",
+"risk": "4",
+"rate": "0.58"},
+{   "waytopay": "3",
+"risk": "5",
+"rate": "0.08"}
+]

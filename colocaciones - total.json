@@ -1,0 +1,157 @@
+[
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8a",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "2200",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8b",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "2500",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8c",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "3500",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8d",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "1500",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8e",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "1000",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "651f553135a350a61267f62b",
+        "esquema": "Cuota puente",
+        "moneda": "PEN",
+        "monto": "1500",
+        "amount": "120",
+        "term": "20",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49b43bfe0818bf3701fa"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2720",
+        "riesgo": "651f553135a350a61267f62d",
+        "esquema": "Cuota flexible",
+        "moneda": "USD",
+        "monto": "877",
+        "amount": "45",
+        "term": "100",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49c93bfe0818bf3701fb"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2720",
+        "riesgo": "651f553135a350a61267f62d",
+        "esquema": "Cuota flexible",
+        "moneda": "PEN",
+        "monto": "500",
+        "amount": "45",
+        "term": "100",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49c93bfe0818bf3701fb"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2721",
+        "riesgo": "651f553135a350a61267f62d",
+        "esquema": "Cuota fija",
+        "moneda": "USD",
+        "monto": "1200",
+        "amount": "32",
+        "term": "58",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49dd3bfe0818bf3701fc"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2721",
+        "riesgo": "651f553135a350a61267f62d",
+        "esquema": "Cuota fija",
+        "moneda": "PEN",
+        "monto": "1200",
+        "amount": "32",
+        "term": "58",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49dd3bfe0818bf3701fc"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2722",
+        "riesgo": "651f553135a350a61267f62e",
+        "esquema": "Cuota mixta",
+        "moneda": "USD",
+        "monto": "2900",
+        "amount": "0.8",
+        "term": "23",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49c93bfe0818bf3701fb"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2722",
+        "riesgo": "651f553135a350a61267f62e",
+        "esquema": "Cuota mixta",
+        "moneda": "PEN",
+        "monto": "3000",
+        "amount": "0.8",
+        "term": "23",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49c93bfe0818bf3701fb"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2723",
+        "riesgo": "651f553135a350a61267f62f",
+        "esquema": "Cuota fija",
+        "moneda": "USD",
+        "monto": "2390",
+        "amount": "0.9",
+        "term": "10",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49f03bfe0818bf3701fd"
+    },
+    {
+        "propiedad": "6537f7f2c92541c9404b2723",
+        "riesgo": "651f553135a350a61267f62f",
+        "esquema": "Cuota fija",
+        "moneda": "PEN",
+        "monto": "2000",
+        "amount": "0.9",
+        "term": "10",
+        "Dependiente": "Dependiente",
+        "motivodependencia":"652d49f03bfe0818bf3701fd"
+    }
+    
+]

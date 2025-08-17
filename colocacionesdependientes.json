@@ -1,0 +1,87 @@
+[
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8a",
+        "moneda": "PEN",
+        "esquema":"Cuota flexible"
+      
+    },
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b2720",
+        "riesgo": "6537f7f2c92541c9404b2c8b",
+        "moneda": "PEN",
+        "esquema":"Cuota fija"
+       
+    },
+    {
+      
+        "propiedad": "6537f7f2c92541c9404b2721",
+        "riesgo": "66537f7f2c92541c9404b2c8c",
+        "moneda": "PEN",
+        "esquema":"Cuota puente"
+     
+    },
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b2722",
+        "riesgo": "6537f7f2c92541c9404b2c8d",
+        "moneda": "PEN",
+        "esquema":"Cuota mixta"
+     
+    },
+    {
+        
+        "propiedad": "6537f7f2c92541c9404b2723",
+        "riesgo": "6537f7f2c92541c9404b2c8e",
+        "moneda": "PEN",
+        "esquema":"Cuota fija"
+      
+    },
+
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b271f",
+        "riesgo": "6537f7f2c92541c9404b2c8a",
+        "moneda": "USD",
+        "esquema":"Cuota flexible"
+      
+    },
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b2720",
+        "riesgo": "6537f7f2c92541c9404b2c8b",
+        "moneda": "USD",
+        "esquema":"Cuota fija"
+       
+    },
+    {
+      
+        "propiedad": "6537f7f2c92541c9404b2721",
+        "riesgo": "66537f7f2c92541c9404b2c8c",
+        "moneda": "USD",
+        "esquema":"Cuota puente"
+     
+    },
+    {
+       
+        "propiedad": "6537f7f2c92541c9404b2722",
+        "riesgo": "6537f7f2c92541c9404b2c8d",
+        "moneda": "USD",
+        "esquema":"Cuota mixta"
+     
+    },
+    {
+        
+        "propiedad": "6537f7f2c92541c9404b2723",
+        "riesgo": "6537f7f2c92541c9404b2c8e",
+        "moneda": "USD",
+        "esquema":"Cuota fija"
+      
+    }
+    
+    
+
+
+]

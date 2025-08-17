@@ -1,0 +1,100 @@
+[{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "01",
+    "name_district": "CHACHAPOYAS    ",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+    "propiedad":"615fcffa02cc7e1179476c73"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "02",
+    "name_district": "BAGUA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+     "propiedad":"615fcffa02cc7e1179476c74"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "03",
+    "name_district": "BONGARA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+    "propiedad":"615fcffa02cc7e1179476c75"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "04",
+    "name_district": "CONDORCANQUI",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+    "propiedad":"615fcffa02cc7e1179476c76"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "05",
+    "name_district": "LUYA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+    "propiedad":"615fcffa02cc7e1179476c77"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "05",
+    "name_district": "LUYA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+    "propiedad":"615fcffa02cc7e1179476c73"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "06",
+    "name_district": "RODRIGUEZ DE MENDOZA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+     "propiedad":"615fcffa02cc7e1179476c74"
+},
+{
+    "code_depart": "01",
+    "depart_name": "AMAZONAS",
+    "code_province": "01",
+    "province_code": "CHACHAPOYAS    ",
+    "code_district": "07",
+    "name_district": "UTCUBAMBA",
+    "riesgo": "615fcffa02cc7e11794771e7",
+    "moneda": "PEN",
+    "esquema": "Cuota flexible",
+     "propiedad":"615fcffa02cc7e1179476c75"
+}
+
+
+
+]

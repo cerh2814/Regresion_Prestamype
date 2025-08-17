@@ -1,0 +1,352 @@
+[{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1281",
+    "name_district": "CERCADO DE LIMA",
+   
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1282",
+    "name_district": "ANCÓN",
+ 
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1283",
+    "name_district": "ATE"
+  
+
+
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1284",
+    "name_district": "BARRANCO"
+ 
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1285",
+    "name_district": "BREÑA"
+
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1286",
+    "name_district": "CARABAYLLO"
+
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1287",
+    "name_district": "CHACLACAYO"
+
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1288",
+    "name_district": "CHORRILLOS"
+  
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1289",
+    "name_district": "CIENEGUILLA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1290",
+    "name_district": "COMAS"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1291",
+    "name_district": "EL AGUSTINO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1292",
+    "name_district": "INDEPENDENCIA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1293",
+    "name_district": "JESUS MARIA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1294",
+    "name_district": "LA MOLINA"
+},{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1295",
+    "name_district": "LA VICTORIA"
+},{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1296",
+    "name_district": "LINCE"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1297",
+    "name_district": "LOS OLIVOS"
+},{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1298",
+    "name_district": "LURIGANCHO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1299",
+    "name_district": "LURIN"
+},{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1300",
+    "name_district": "MAGDALENA DEL MAR"
+}
+,{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1301",
+    "name_district": "PUEBLO LIBRE"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1302",
+    "name_district": "MIRAFLORES"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1303",
+    "name_district": "PACHACAMAC"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1304",
+    "name_district": "PUCUSANA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1305",
+    "name_district": "PUENTE PIEDRA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1306",
+    "name_district": "PUNTA HERMOSA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1307",
+    "name_district": "PUNTA NEGRA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1308",
+    "name_district": "RIMAC"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1309",
+    "name_district": "SAN BARTOLO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1310",
+    "name_district": "SAN BORJA"
+},{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1311",
+    "name_district": "SAN ISIDRO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1312",
+    "name_district": "SAN JUAN DE LURIGANCHO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1313",
+    "name_district": "SAN JUAN DE MIRAFLORES"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1314",
+    "name_district": "SAN LUIS"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1315",
+    "name_district": "SAN MARTIN DE PORRES"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1316",
+    "name_district": "SAN MIGUEL"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1317",
+    "name_district": "SANTA ANITA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1318",
+    "name_district": "SANTA MARIA DEL MAR"
+   
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1319",
+    "name_district": "SANTA ROSA"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1320",
+    "name_district": "SANTIAGO DE SURCO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1321",
+    "name_district": "SURQUILLO"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1322",
+    "name_district": "VILLA EL SALVADOR"
+},
+{
+    "code_depart": "15",
+    "depart_name": "LIMA",
+    "code_province": "128",
+    "province_code": "LIMA",
+    "code_district": "1323",
+    "name_district": "VILLA MARIA DEL TRIUNFO"
+}
+
+]

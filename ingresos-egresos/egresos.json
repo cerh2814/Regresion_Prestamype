@@ -1,0 +1,351 @@
+[
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"2do INTENTO ADELANTO",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"2do INTENTO GARANTÍA",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"2do INTENTO RETIRO",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COM.MANTENIM",
+    "monto":"58.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COM.OP.OTRA.LOCAL",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIONES DE ÉXITO",
+    "monto":"11.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN BANCARIA SWIFT",
+    "monto":"120.33"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN CONFIRMING REGULARIZADO",
+    "monto":"56.69"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN DE ESTRUCTURACIÓN",
+    "monto":"23.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN INTERBANCARIA DESEMBOLSO CONFIRMING",
+    "monto":"85.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"DEVOLUCIÓN COMISIÓN CONFIRMING",
+    "monto":"5.6"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"DEVOLUCIÓN DE PAGO EXCEDENTE",
+    "monto":"1.2"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"DEVOLUCIÓN DEPÓSITO EN EFECTIVO",
+    "monto":"0.20"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"DEVOLUCIÓN EN OTRA MONEDA",
+    "monto":"120.63"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"ENVIO.EST.CTA",
+    "monto":"120.01"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"GASTO CUENTA ADMINISTRATIVA",
+    "monto":"120.65"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"IGV DEL INTERÉS COMPENSATORIO CONFIRMING",
+    "monto":"12.11"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"IMPUESTO 2DA CATEGORÍA",
+    "monto":"20.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"IMPUESTO ITF",
+    "monto":"220"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"MANT TD ADIC NEG",
+    "monto":"220"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"OTROS RELACIONADO A LA SUBASTA",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"PAGO CORDADA INTERESES",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"PAGOS REGISTRADOS",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"PRÉSTAMO CAJA CHICA",
+    "monto":"58.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"Préstamo por vía BCP",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"SUBASTA CON CAMBIO DE MONEDA",
+    "monto":"11.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"SUBASTA CON EXCEPCIÓN",
+    "monto":"120.33"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"TRANSFERENCIA IDENTIFICADA",
+    "monto":"56.69"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"PEN",
+    "movimiento":"TRANSFERENCIAS SWIFT",
+    "monto":"23.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"2do INTENTO ADELANTO",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"2do INTENTO GARANTÍA",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"2do INTENTO RETIRO",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COM.MANTENIM",
+    "monto":"58.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COM.OP.OTRA.LOCAL",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COMISIONES DE ÉXITO",
+    "monto":"11.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN BANCARIA SWIFT",
+    "monto":"120.33"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN CONFIRMING REGULARIZADO",
+    "monto":"56.69"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN DE ESTRUCTURACIÓN",
+    "monto":"23.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN INTERBANCARIA DESEMBOLSO CONFIRMING",
+    "monto":"85.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"DEVOLUCIÓN COMISIÓN CONFIRMING",
+    "monto":"5.6"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"DEVOLUCIÓN DE PAGO EXCEDENTE",
+    "monto":"1.2"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"DEVOLUCIÓN DEPÓSITO EN EFECTIVO",
+    "monto":"0.20"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"DEVOLUCIÓN EN OTRA MONEDA",
+    "monto":"120.63"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"ENVIO.EST.CTA",
+    "monto":"120.01"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"GASTO CUENTA ADMINISTRATIVA",
+    "monto":"120.65"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"IGV DEL INTERÉS COMUSDSATORIO CONFIRMING",
+    "monto":"12.11"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"IMPUESTO 2DA CATEGORÍA",
+    "monto":"20.36"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"IMPUESTO ITF",
+    "monto":"220"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"MANT TD ADIC NEG",
+    "monto":"220"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"OTROS RELACIONADO A LA SUBASTA",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"PAGO CORDADA INTERESES",
+    "monto":"12.30"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"PAGOS REGISTRADOS",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"PRÉSTAMO CAJA CHICA",
+    "monto":"58.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"Préstamo por vía BCP",
+    "monto":"120"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"SUBASTA CON CAMBIO DE MONEDA",
+    "monto":"11.00"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"SUBASTA CON EXCEPCIÓN",
+    "monto":"120.33"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"TRANSFERENCIA IDENTIFICADA",
+    "monto":"56.69"
+},
+{
+    "transaccions":"egreso",
+    "moneda":"USD",
+    "movimiento":"TRANSFERENCIAS SWIFT",
+    "monto":"23.36"
+}
+
+]

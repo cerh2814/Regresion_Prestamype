@@ -1,0 +1,242 @@
+[
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIONES INTERBANCARIAS",
+    "monto":"12.30"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN CONFIRMING SIN UTILIZAR",
+    "monto":"12.30"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"COMISIÓN INTERBANCARIA CONFIRMING",
+    "monto":"120"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"DEPÓSITO CUENTA ADMINISTRATIVA",
+    "monto":"58.00"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"DEV PRÉSTAMO CAJA CHICA",
+    "monto":"120"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"DEV PRÉSTAMO POR VÍA BCP",
+    "monto":"11.00"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"DEVOL. ITF",
+    "monto":"120.33"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"ENTR.EFEC.",
+    "monto":"56.69"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"ENTREGA C/CHEQUES  FUE",
+    "monto":"23.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"EXCEDENTE DE PAGO",
+    "monto":"85.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"OTROS RELACIONADO A LA SUBASTA",
+    "monto":"5.6"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"PAGOS SIN REGISTRAR",
+    "monto":"1.2"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"REBOTE DE ADELANTO",
+    "monto":"0.20"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"REBOTE DE GARANTÍA",
+    "monto":"120.63"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"REBOTE DE RETIRO",
+    "monto":"120.01"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"REEMBOLSO CORDADA INTERESES",
+    "monto":"120.65"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"REGUL. COMISION",
+    "monto":"12.11"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"SUBASTA CON CAMBIO DE MONEDA",
+    "monto":"20.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"SUBASTA CON EXCEPCIÓN",
+    "monto":"220"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"PEN",
+    "movimiento":"TRANSFERENCIA NO IDENTIFICADA",
+    "monto":"220"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"COMISIONES INTERBANCARIAS",
+    "monto":"12.30"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN CONFIRMING SIN UTILIZAR",
+    "monto":"12.30"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"COMISIÓN INTERBANCARIA CONFIRMING",
+    "monto":"120"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"DEPÓSITO CUENTA ADMINISTRATIVA",
+    "monto":"58.00"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"DEV PRÉSTAMO CAJA CHICA",
+    "monto":"120"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"DEV PRÉSTAMO POR VÍA BCP",
+    "monto":"11.00"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"DEVOL. ITF",
+    "monto":"120.33"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"ENTR.EFEC.",
+    "monto":"56.69"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"ENTREGA C/CHEQUES  FUE",
+    "monto":"23.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"EXCEDENTE DE PAGO",
+    "monto":"85.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"OTROS RELACIONADO A LA SUBASTA",
+    "monto":"5.6"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"PAGOS SIN REGISTRAR",
+    "monto":"1.2"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"REBOTE DE ADELANTO",
+    "monto":"0.20"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"REBOTE DE GARANTÍA",
+    "monto":"120.63"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"REBOTE DE RETIRO",
+    "monto":"120.01"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"REEMBOLSO CORDADA INTERESES",
+    "monto":"120.65"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"REGUL. COMISION",
+    "monto":"12.11"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"SUBASTA CON CAMBIO DE MONEDA",
+    "monto":"20.36"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"SUBASTA CON EXCEPCIÓN",
+    "monto":"220"
+},
+{
+    "transaccions":"ingreso",
+    "moneda":"USD",
+    "movimiento":"TRANSFERENCIA NO IDENTIFICADA",
+    "monto":"220"
+}
+]

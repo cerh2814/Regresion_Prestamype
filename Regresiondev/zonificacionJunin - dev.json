@@ -1,0 +1,290 @@
+[
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1036",
+    "name_district": "HUANCAYO",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8a",
+    "esquema":"Cuota flexible"
+    
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1037",
+    "name_district": "CARHUACALLANGA",
+    "propiedad":"6537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8b",
+    "esquema":"Cuota fija"   
+  
+
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1038",
+    "name_district": "CHACAPAMPA",
+    "propiedad":"6537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8c",
+    "esquema":"Cuota puente"   
+    
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1039",
+    "name_district": "CHICCHE",
+    "propiedad":"6537f7f2c92541c9404b2722",
+    "riesgo":"6537f7f2c92541c9404b2c8d",
+    "esquema":"Cuota puente"  
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1040",
+    "name_district": "CHILCA",
+    "propiedad":"6537f7f2c92541c9404b2723",
+    "riesgo":"6537f7f2c92541c9404b2c8e"  
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1041",
+    "name_district": "CHONGOS ALTO",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8a"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1042",
+    "name_district": "CHUPURO",
+    "propiedad":"66537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8b" 
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1043",
+    "name_district": "COLCA",
+    "propiedad":"6537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8c" 
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1044",
+    "name_district": "CULLHUAS",
+    "propiedad":"6537f7f2c92541c9404b2722",
+    "riesgo":"6537f7f2c92541c9404b2c8d"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1045",
+    "name_district": "EL TAMBO",
+    "propiedad":"6537f7f2c92541c9404b2723",
+    "riesgo":"6537f7f2c92541c9404b2c8a" 
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1046",
+    "name_district": "HUACRAPUQUIO",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8b"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1047",
+    "name_district": "HUALHUAS",
+    "propiedad":"66537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8c"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1048",
+    "name_district": "HUANCAN",
+    "propiedad":"66537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8d"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1049",
+    "name_district": "HUASICANCHA",
+    "propiedad":"66537f7f2c92541c9404b2722",
+    "riesgo":"6537f7f2c92541c9404b2c8a"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1050",
+    "name_district": "HUAYUCACHI",
+    "propiedad":"66537f7f2c92541c9404b2723",
+    "riesgo":"6537f7f2c92541c9404b2c8b"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1051",
+    "name_district": "INGENIO",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8c"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1052",
+    "name_district": "PARIAHUANCA",
+    "propiedad":"66537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8d"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1053",
+    "name_district": "PILCOMAYO",
+    "propiedad":"66537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8a"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1054",
+    "name_district": "PUCARA",
+    "propiedad":"66537f7f2c92541c9404b2722",
+    "riesgo":"6537f7f2c92541c9404b2c8b"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1055",
+    "name_district": "QUICHUAY",
+    "propiedad":"66537f7f2c92541c9404b2723",
+    "riesgo":"6537f7f2c92541c9404b2c8c"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1056",
+    "name_district": "QUILCAS",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8d"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1057",
+    "name_district": "SAN AGUSTIN",
+    "propiedad":"66537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8a"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1058",
+    "name_district": "SAN JERONIMO DE TUNAN",
+    "propiedad":"66537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8b"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1059",
+    "name_district": "SAÑO",
+    "propiedad":"66537f7f2c92541c9404b2722",
+    "riesgo":"6537f7f2c92541c9404b2c8c"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1060",
+    "name_district": "SAPALLANGA",
+    "propiedad":"66537f7f2c92541c9404b2723",
+    "riesgo":"6537f7f2c92541c9404b2c8d" 
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1061",
+    "name_district": "SICAYA",
+    "propiedad":"6537f7f2c92541c9404b271f",
+    "riesgo":"6537f7f2c92541c9404b2c8e"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1062",
+    "name_district": "SANTO DOMINGO DE ACOBAMBA",
+    "propiedad":"66537f7f2c92541c9404b2720",
+    "riesgo":"6537f7f2c92541c9404b2c8a"
+},
+{
+    "code_depart": "12",
+    "depart_name": "JUNÍN",
+    "code_province": "104",
+    "province_code": "HUANCAYO",
+    "code_district": "1063",
+    "name_district": "VIQUES",
+    "propiedad":"66537f7f2c92541c9404b2721",
+    "riesgo":"6537f7f2c92541c9404b2c8b"
+}
+]

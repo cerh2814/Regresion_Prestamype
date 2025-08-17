@@ -1,0 +1,50 @@
+const fs = require('fs');
+
+const data1 = {
+    "relation": "{{relation}}",
+    "ruc": "{{ruc}}",
+    "name": "addddd",
+    "phone": "98555555555",
+    "product_type": "factoring",
+    "power_of_attorney": "https://prestamype.s3.amazonaws.com/dev/factoring/provider/power-of-attorney_bT8BARNLiCXB.pdf?q=0.7617404223847832",
+    "document_image": {
+        "front": "https://prestamype.s3.amazonaws.com/dev/factoring/auth_customer/document-front_image_65ff9fc3ef99cde8505ebe38_0o70yi4Szhxs.jpeg?q=0.7986870030987681",
+        "back": "https://prestamype.s3.amazonaws.com/dev/factoring/auth_customer/document-back_image_65ff9fc8ef99cde8505ebe3c_eOA7EjGK3VJp.jpeg?q=0.7592796035000475"
+    },
+    "provider": {
+        "document_type": "dni",
+        "email": "devtest01@yopmail.com",
+        "document": "44885574",
+        "phone": "11111111111"
+    }
+};
+
+const data2 = [
+    {
+        "relation": "653db03cb7af0c212c0011ff",
+        "ruc": "85555555555",
+        "provider": {
+            "mail": "tester01@yopmail.com",
+            "doc": "18064588"
+        }
+    },
+    {
+        "relation": "653db03cb7af0c212c0011fa",
+        "ruc": "85555555556",
+        "provider": {
+            "mail": "tester02@yopmail.com",
+            "doc": "18064588"
+        }
+    }
+];
+
+// Convertir los objetos a formato JSON
+const jsonData1 = JSON.stringify(data1, null, 2);
+const jsonData2 = JSON.stringify(data2, null, 2);
+
+// Escribir el JSON en un archivo
+fs.writeFileSync('datos1.json', jsonData1);
+fs.writeFileSync('datos2.json', jsonData2);
+
+console.log('Los archivos JSON se han creado exitosamente.');
+

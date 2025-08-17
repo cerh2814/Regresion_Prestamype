@@ -1,0 +1,444 @@
+[
+    {
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b271f",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8a",
+    "schema": "Cuota flexible",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2720",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8b",
+    "schema": "Cuota fija",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2721",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8c",
+    "schema": "Cuota puente",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2722",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8d",
+    "schema": "Cuota mixta",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2723",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8e",
+    "schema": "Cuota flexible",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b271f",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8a",
+    "schema": "Cuota flexible",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2720",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8b",
+    "schema": "Cuota fija",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2721",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8c",
+    "schema": "Cuota puente",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2722",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8d",
+    "schema": "Cuota mixta",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+},
+{
+    "applicant": [
+        {
+            "document_type": "dni",
+            "document_number": "88888888",
+            "name": "dev",
+            "last_name": "dev",
+            "occupation": "dev"
+        }
+    ],
+    "property": {
+        "ubigeo": {
+            "departament": {
+                "code": "06",
+                "name": "CAJAMARCA"
+            },
+            "province": {
+                "code": "56",
+                "name": "CELENDIN"
+            },
+            "district": {
+                "code": "582",
+                "name": "HUASMIN"
+            }
+        },
+        "id_type_property": "6537f7f2c92541c9404b2723",
+        "branch_departament": [
+            {
+                "name": "APURIMAC",
+                "code": "03"
+            }
+        ]
+    },
+    "id_risk": "6537f7f2c92541c9404b2c8e",
+    "schema": "Cuota flexible",
+    "currency": "PEN",
+    "loan_amount": 205000,
+    "amount_operating_expenses": 1600,
+    "rate": {
+        "monthly": 11
+    },
+    "ratio": 4,
+    "term": 24
+}
+]
